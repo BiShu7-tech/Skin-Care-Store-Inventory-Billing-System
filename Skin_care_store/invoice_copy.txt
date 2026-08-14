@@ -1,0 +1,208 @@
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Sell
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 6
+Free Units       : 2
+Total Units      : 8
+Unit Price       : 700.00
+Total Cost       : 4200.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 10
+Free Units       : 3
+Total Units      : 13
+Unit Price       : 700.00
+Total Cost       : 7000.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 15
+Free Units       : 5
+Total Units      : 20
+Unit Price       : 700.00
+Total Cost       : 10500.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 15
+Free Units       : 5
+Total Units      : 20
+Unit Price       : 700.00
+Total Cost       : 10500.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Sell
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 15
+Free Units       : 5
+Total Units      : 20
+Unit Price       : 700.00
+Total Cost       : 10500.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : Bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 15
+Free Units       : 5
+Total Units      : 20
+Unit Price       : 700.00
+Total Cost       : 10500.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Sell
+Buyer Name       : Bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 15
+Free Units       : 5
+Total Units      : 20
+Unit Price       : 700.00
+Total Cost       : 10500.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 15
+Free Units       : 5
+Total Units      : 20
+Unit Price       : 700.00
+Total Cost       : 10500.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Sell
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 16
+Free Units       : 5
+Total Units      : 21
+Unit Price       : 700.00
+Total Cost       : 11200.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 11
+Free Units       : 3
+Total Units      : 14
+Unit Price       : 700.00
+Total Cost       : 7700.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Sell
+Buyer Name       : bishu
+Product          : Skin Cleanser
+Company          : Cetaphil
+Quantity         : 10
+Free Units       : 3
+Total Units      : 13
+Unit Price       : 280.00
+Total Cost       : 2800.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Buy
+Buyer Name       : bishu
+Product          : Sunscreen
+Company          : Aqualogica
+Quantity         : 2
+Free Units       : 0
+Total Units      : 2
+Unit Price       : 700.00
+Total Cost       : 1400.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
+=============================================
+                   INVOICE                   
+=============================================
+Transaction Type : Sell
+Buyer Name       : bishu
+Product          : Skin Cleanser
+Company          : Cetaphil
+Quantity         : 2
+Free Units       : 0
+Total Units      : 2
+Unit Price       : 280.00
+Total Cost       : 560.00
+=============================================
+Thank you for your transaction!
+=============================================
+--------------------------------------------------
